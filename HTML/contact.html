@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Landing Page/Contact</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <!-- Navbar section -->
+    <nav class="nav">
+        <div class="nav-logo">
+            <a href="#" class="logo">Pizza <span class="pizza">🍕</span></a>
+        </div>
+
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a href="./index.html" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+                <a href="./about.html" class="nav-link">About</a>
+            </li>
+            <li class="nav-item">
+                <a href="./menu.html" class="nav-link">Menu</a>
+            </li>
+            <li class="nav-item">
+                <a href="./contact.html" class="nav-link on-active">Contact</a>
+            </li>
+            <li class="nav-item">
+                <a href="./FaQ.html" class="nav-link">FAQ</a>
+            </li>
+            <li class="nav-item">
+                <a href="./menu.html" class="pizza-icon"><span class="pizza">🍕</span></a>
+            </li>
+
+        </ul>
+
+        <div class="navbar-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+    </nav>
+
+
+    <div class="contact-section">
+        <div class="contact-desc">
+            <div>
+                <h2>Get in Touch</h2>
+                <h3>We'd Love to Hear from You</h3>
+            </div>
+            <p>Whether you have a question about our menu, need catering services, or just want to give feedback, we're here for you</p>
+        </div>
+
+        <div class="contact__container">
+            <form id="contactForm">
+                <h2>Contact Us</h2>
+                <input type="text" id="fullname" placeholder="Fullname" />
+                <input type="email" id="email" placeholder="Email Address" />
+                <input type="text" id="mobileNum" placeholder="Mobile Number" />
+                <input type="text" id="emailSubject" placeholder="Email Subject" />
+                <textarea id="message" cols="30" rows="10" placeholder="Your Message"></textarea>
+                <a href="#" id="sendMessageBtn" >Submit</a>
+            </form>
+            <img src="../svgImages/undraw_personal_email_re_4lx7.svg" alt="">
+        </div>
+
+    </div>
+
+
+
+    <div class="contact" id="contact">
+        <div class="user-data" style="display: none;">
+          <p><strong>Full Name:</strong></p>
+          <p><strong>Email Address:</strong></p>
+          <p><strong>Mobile Number:</strong></p>
+          <p><strong>Email Subject:</strong></p>
+          <p><strong>Message:</strong> ${userData.message}</p>
+      </div>
+    </div>
+
+    <script src="../JS/index.js"></script>
+</body>
+</html>

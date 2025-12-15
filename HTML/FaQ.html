@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Landing Page/FAQ</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <!-- Navbar section -->
+    <nav class="nav">
+        <div class="nav-logo">
+            <a href="#" class="logo">Pizza <span class="pizza">🍕</span></a>
+        </div>
+
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a href="./index.html" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+                <a href="./about.html" class="nav-link">About</a>
+            </li>
+            <li class="nav-item">
+                <a href="./menu.html" class="nav-link">Menu</a>
+            </li>
+            <li class="nav-item">
+                <a href="./contact.html" class="nav-link">Contact</a>
+            </li>
+            <li class="nav-item">
+                <a href="./FaQ.html" class="nav-link on-active">FAQ</a>
+            </li>
+            <li class="nav-item">
+                <a href="./menu.html" class="pizza-icon"><span class="pizza">🍕</span></a>
+            </li>
+
+        </ul>
+
+        <div class="navbar-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        
+    </nav>
+
+    <div class="faq-section">
+        <div class="faq-heading">
+            <h2>Frequently Asked Questions</h2>
+            <img src="../svgImages/undraw_questions_re_1fy7.svg" alt="" class="faq-img">
+        </div>
+        <div class="faq-container">
+                    <div class="faq-box">
+                        <div class="faq-question">How do I place an order? <span> &#8595;</span></div>
+                        <div class="faq-answer">You can place an order directly from our website or call us. We offer both delivery and pickup options.</div>
+                    </div>
+                    <div class="faq-box">
+                        <div class="faq-question">What are your delivery hours? <span> &#8595;</span></div>
+                        <div class="faq-answer">We deliver from 11 AM to 11 PM daily. You can place an order during these hours for same-day delivery.</div>
+                    </div>
+    
+                    <div class="faq-box">
+                        <div class="faq-question">How long does delivery usually take? <span> &#8595;</span></div>
+                        <div class="faq-answer">Delivery typically takes 30-45 minutes, depending on your location and order size. We’ll provide an estimated delivery time when you place your order</div>
+                    </div>
+    
+                    <div class="faq-box">
+                        <div class="faq-question">Do you offer vegan pizzas?<span> &#8595;</span></div>
+                        <div class="faq-answer">Yes, we have a variety of vegan options, including plant-based cheese and veggie toppings.</div>
+                    </div>
+    
+                    <div class="faq-box">
+                        <div class="faq-question">Can I customize my pizza?<span> &#8595;</span></div>
+                        <div class="faq-answer">Absolutely! You can choose your preferred crust, sauce, cheese, and toppings to create a pizza that’s just right for you.</div>
+                    </div>
+
+                    <div class="faq-box">
+                        <div class="faq-question">What payment methods do you accept?<span> &#8595;</span></div>
+                        <div class="faq-answer">We accept all major credit cards, PayPal, and cash on delivery. You can also use Apple Pay or Google Pay for online orders.</div>
+                    </div>
+
+                    <div class="faq-box">
+                        <div class="faq-question">Can I schedule a delivery in advance?<span> &#8595;</span></div>
+                        <div class="faq-answer">Yes, you can place an order in advance and schedule it for delivery at your preferred time.</div>
+                    </div>
+
+                    <div class="faq-box">
+                        <div class="faq-question">What should I do if I receive the wrong order?<span> &#8595;</span></div>
+                        <div class="faq-answer">If there’s an issue with your order, please contact us immediately. We’ll do our best to resolve it as quickly as possible, including sending a replacement or offering a refund.</div>
+                    </div>
+        </div>
+    </div>
+
+
+    <script>
+        const faqBoxes = document.querySelectorAll('.faq-box');
+    
+        faqBoxes.forEach(box => {
+            box.addEventListener('click', function() {
+                const answer = this.querySelector('.faq-answer');
+                if (answer) { // Check if the answer exists
+                    answer.classList.toggle('active');
+                } else {
+                    console.error('No .faq-answer found inside this .faq-box');
+                }
+            });
+        });
+    </script>
+
+    <script src="../JS/index.js"></script>
+</body>
+</html>
